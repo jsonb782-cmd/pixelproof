@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelProof — Privacy Policy</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f6f7fb; color: #0f172a; font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; }
+  .mark { width: 24px; height: 24px; border-radius: 7px; background: linear-gradient(135deg, #7c8cff, #a855f7); }
+  h1 { margin: 28px 0 6px; font-size: 34px; letter-spacing: -0.8px; }
+  .updated { color: #64748b; font-size: 14px; margin-bottom: 28px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 26px 28px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); margin-bottom: 18px; }
+  .tldr { border-color: #c7d2fe; background: linear-gradient(135deg, #eef2ff, #faf5ff); }
+  .tldr strong { color: #3730a3; }
+  h2 { margin: 0 0 10px; font-size: 19px; letter-spacing: -0.2px; }
+  p { margin: 0 0 10px; color: #334155; }
+  ul { margin: 8px 0 0; padding-left: 22px; color: #334155; }
+  li { margin-bottom: 6px; }
+  code { background: #f1f5f9; padding: 1px 6px; border-radius: 6px; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+  th { color: #64748b; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+  footer { color: #94a3b8; font-size: 13px; margin-top: 28px; text-align: center; }
+  a { color: #4f46e5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="mark"></span>PixelProof</div>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: December 31, 2026 · Applies to the PixelProof browser extension and this website.</div>
+
+  <div class="card tldr">
+    <h2>The short version</h2>
+    <p><strong>PixelProof does not collect, transmit, sell or share any personal data.</strong> Everything the extension does — overlaying mockups, computing pixel diffs, capturing a viewport for your own comparison, storing your layers and notes — happens locally inside your browser. There is no account, no analytics, no tracking and no server that receives your data.</p>
+  </div>
+
+  <div class="card">
+    <h2>What the extension processes (on your device only)</h2>
+    <ul>
+      <li><strong>Design mockups you add</strong> (images you drag, paste or pick) — kept in local extension storage so your layers survive a page reload.</li>
+      <li><strong>Layer settings and annotations</strong> — position, size, opacity, blend mode, notes and pins — stored locally per URL.</li>
+      <li><strong>Viewport screenshots</strong> — when you click <em>Pixel diff</em> or <em>Export report</em>, the extension captures the visible tab through Chrome's <code>captureVisibleTab</code> API. The image is processed in memory on your device to compute a diff / build the report and is never uploaded anywhere. If you choose to export a report, the file is saved to your computer by your browser's own download mechanism.</li>
+    </ul>
+    <p>All of the above stays on your device. PixelProof makes no network requests.</p>
+  </div>
+
+  <div class="card">
+    <h2>Permissions and why they are needed</h2>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td><code>activeTab</code></td><td>Gives temporary access to the tab you are on, only after you click the PixelProof toolbar icon (or use its shortcut), so the panel can be shown and the visible viewport captured for pixel diff / QA report. No broad host permissions are requested.</td></tr>
+      <tr><td><code>scripting</code></td><td>Injects the PixelProof panel and overlay into the current tab when you activate the extension.</td></tr>
+      <tr><td><code>storage</code></td><td>Keeps your layers, settings and annotations locally, per URL.</td></tr>
+      <tr><td><code>unlimitedStorage</code></td><td>Design mockups can be large images; this lets locally stored layers persist without hitting the default storage quota.</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not collect personal information, browsing history, page content, keystrokes or location data.</li>
+      <li>We do not use analytics, advertising, fingerprinting or third-party trackers.</li>
+      <li>We do not sell or share data with anyone — there is no data to sell or share.</li>
+      <li>We do not use remote code; all code ships inside the extension package.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Data retention and deletion</h2>
+    <p>Layers, settings and annotations are stored locally in your browser (<code>chrome.storage.local</code>). You can delete individual layers or notes inside the extension at any time, and uninstalling PixelProof removes all locally stored data. We hold no copies because we never receive any.</p>
+  </div>
+
+  <div class="card">
+    <h2>Payments (Pro license)</h2>
+    <p>When Pro purchases become available, payments will be processed by a third-party merchant of record (for example Lemon Squeezy or ExtensionPay/Stripe). The merchant handles your payment details and billing information under its own privacy policy; PixelProof only receives a license status tied to your email or license key to unlock Pro features. No payment data is ever stored by the extension.</p>
+  </div>
+
+  <div class="card">
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we will update the date above and, for material changes, note it in the extension's release notes. Continued use of PixelProof after an update means you accept the revised policy.</p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:jsonb782@gmail.com">jsonb782@gmail.com</a> or open an issue on the project's public repository.</p>
+  </div>
+
+  <footer>PixelProof — Design Compare &amp; Visual QA · 100% local, no account, no tracking.</footer>
+</div>
+</body>
+</html>
