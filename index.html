@@ -55,6 +55,8 @@
   .card h3 { margin: 0 0 6px; font-size: 16.5px; letter-spacing: -.1px; }
   .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
   .tag { position: absolute; top: 16px; right: 16px; padding: 2px 8px; border-radius: 999px; background: #ede9fe; color: #6d28d9; font-size: 10.5px; font-weight: 800; letter-spacing: .4px; }
+  .demo-card { max-width: 960px; margin: 0 auto; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 30px 70px rgba(15, 23, 42, .18), 0 4px 14px rgba(15, 23, 42, .06); background: #0b0d12; }
+  .demo-card video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0b0d12; }
   .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .gallery figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 10px 30px rgba(15,23,42,.06); }
   .gallery img { display: block; width: 100%; height: auto; }
@@ -123,6 +125,7 @@
     <div class="links">
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
+      <a href="#demo">Demo</a>
       <a href="#pricing">Pricing</a>
       <a href="#compare">Compare</a>
       <a href="#faq">FAQ</a>
@@ -196,6 +199,22 @@
       <div class="card"><div class="ico">📄</div><h3>QA report export<span class="tag">PRO</span></h3><p>One self-contained HTML file: live screenshot, heatmap, match score and the numbered issue list. Print to PDF in one click.</p></div>
       <div class="card"><div class="ico">⌨️</div><h3>Pixel-precise controls</h3><p>Arrow keys nudge 1px (Shift = 10px), exact X/Y/W/H inputs, fit-width, 1:1, center, drag directly on the page.</p></div>
       <div class="card"><div class="ico">🔒</div><h3>Private by design</h3><p>No account, no cloud, no analytics, no network requests. Minimal <code>activeTab</code> permission — nothing runs until you click.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Demo</div>
+      <h2>Watch PixelProof in 30 seconds</h2>
+      <p>Overlay → difference blend → pixel diff → split view → annotations → QA report.</p>
+    </div>
+    <div class="demo-card">
+      <video controls preload="metadata" playsinline poster="demo-poster.png" width="1280" height="720">
+        <source src="demo-video.mp4" type="video/mp4">
+        Your browser does not support embedded video — <a href="demo-video.mp4">download the 30s demo</a>.
+      </video>
     </div>
   </div>
 </section>
